@@ -1,659 +1,332 @@
 [
   {
     "id": 1,
-    "name": "Agra Red Sandstone Tiles",
-    "slug": "agra-red-sandstone-tiles",
+    "name": "Dholpur Red Sandstone Tiles",
+    "slug": "dholpur-red-sandstone-tiles",
     "categorySlug": "sandstone-tiles",
     "categoryName": "Sandstone Tiles",
-    "description": "Agra Red Sandstone, famously used in the Agra Fort and Taj Mahal, is a robust and weather-resistant natural stone. Its deep red hue and smooth texture make it an excellent choice for exterior paving, cladding, and landscaping.",
-    "shortDescription": "Classic deep red sandstone from Agra, known for its historic use and durability.",
+    "description": "Dholpur Red Sandstone is quarried right here in Sarmathura, Dholpur — the heart of Rajasthan's red sandstone belt. Its deep, uniform red tone, fine grain, and strong weather resistance make it an excellent choice for exterior paving, flooring, and wall cladding.",
+    "shortDescription": "Deep red sandstone tiles quarried in Dholpur, Rajasthan — durable and weather-resistant.",
     "images": [
       "/images/products/agra red natural.png",
-      "https://images.unsplash.com/photo-1565182999561-18d7dc61c393?w=800&q=80"
+      "/images/products/wall-stone-cladding.jpg"
     ],
     "finishType": "Natural/Honed",
-    "finishTypes": [
-      "Natural",
-      "Honed",
-      "Sandblasted"
-    ],
+    "finishTypes": ["Natural", "Honed", "Sandblasted"],
     "size": "600x300mm",
-    "sizes": [
-      "300x300mm",
-      "600x300mm",
-      "600x600mm",
-      "Custom"
-    ],
+    "sizes": ["300x300mm", "600x300mm", "600x600mm", "Custom"],
     "color": "Red",
     "thickness": "20-30mm",
-    "applications": [
-      "Paving",
-      "Wall Cladding",
-      "Monuments",
-      "Flooring"
-    ],
+    "applications": ["Paving", "Wall Cladding", "Flooring", "Driveways"],
     "moq": "50 sq.m",
     "exportDetails": "Carefully packed in sturdy wooden crates for safe global export.",
     "isFeatured": true,
-    "tags": "agra red sandstone tiles historic monument paving"
+    "tags": "dholpur red sandstone tiles rajasthan paving flooring"
   },
   {
     "id": 2,
-    "name": "Beige Sandstone Slabs",
-    "slug": "beige-sandstone-slabs",
-    "categorySlug": "sandstone-slabs",
-    "categoryName": "Sandstone Slabs",
-    "description": "Premium Beige Sandstone slabs offer a warm, neutral color palette that seamlessly blends with both modern and traditional architectural styles. Its consistent tone and fine grain make it highly versatile for indoor and outdoor use.",
-    "shortDescription": "Versatile and elegant beige sandstone slabs for a clean, neutral aesthetic.",
+    "name": "Dholpur Beige Sandstone Tiles",
+    "slug": "dholpur-beige-sandstone-tiles",
+    "categorySlug": "sandstone-tiles",
+    "categoryName": "Sandstone Tiles",
+    "description": "Dholpur Beige Sandstone offers a warm, neutral tone with a fine, consistent grain. Quarried alongside our red stone in Dholpur, Rajasthan, it suits both contemporary and traditional flooring, paving, and patio projects.",
+    "shortDescription": "Warm beige Dholpur sandstone tiles, versatile for indoor and outdoor flooring.",
     "images": [
-       "/images/products/beige Sand Stone tile.png",
-      "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&q=80"
+      "/images/products/beige Sand Stone tile.png",
+      "/images/products/villa-beige-flooring.jpg"
     ],
     "finishType": "Polished/Natural",
-    "finishTypes": [
-      "Polished",
-      "Natural",
-      "Brushed"
-    ],
-    "size": "1200x600mm",
-    "sizes": [
-      "600x600mm",
-      "1200x600mm",
-      "Custom"
-    ],
-    "color": "Beige/Cream",
-    "thickness": "20-40mm",
-    "applications": [
-      "Flooring",
-      "Pool Surrounds",
-      "Patios",
-      "Countertops"
-    ],
-    "moq": "40 sq.m",
+    "finishTypes": ["Polished", "Natural", "Brushed"],
+    "size": "600x300mm",
+    "sizes": ["300x300mm", "600x300mm", "600x600mm", "Custom"],
+    "color": "Beige/Buff",
+    "thickness": "20-30mm",
+    "applications": ["Flooring", "Patios", "Pool Surrounds", "Driveways"],
+    "moq": "50 sq.m",
     "exportDetails": "Available in full container loads with export-grade packaging.",
     "isFeatured": true,
-    "tags": "beige sandstone slabs neutral elegant flooring"
+    "tags": "dholpur beige sandstone tiles buff flooring patio"
   },
   {
     "id": 3,
-    "name": "Agra Red Sandstone Pebbles",
-    "slug": "agra-red-sandstone-pebbles",
-    "categorySlug": "garden-stone",
-    "categoryName": "Garden Stone",
-    "description": "Smooth, naturally tumbled Agra Red Sandstone pebbles. These vibrant red pebbles add a striking contrast to gardens, pathways, and water features, bringing a touch of natural warmth to any landscape design.",
-    "shortDescription": "Vibrant red tumbled sandstone pebbles for decorative landscaping.",
-    "images": [
-       "/images/products/agra red pables.png",
-      "https://images.unsplash.com/photo-1597220004564-4feda7f8bdb9?w=800&q=80"
-    ],
-    "finishType": "Tumbled",
-    "finishTypes": [
-      "Tumbled",
-      "Natural"
-    ],
-    "size": "20-40mm",
-    "sizes": [
-      "10-20mm",
-      "20-40mm",
-      "40-60mm"
-    ],
-    "color": "Red",
-    "thickness": "N/A",
-    "applications": [
-      "Garden Borders",
-      "Pathways",
-      "Planters",
-      "Water Features"
-    ],
-    "moq": "1000 kg",
-    "exportDetails": "Packed in 20kg poly bags or 1-ton jumbo bags.",
-    "isFeatured": false,
-    "tags": "agra red sandstone pebbles decorative garden landscaping"
-  },
-  {
-    "id": 4,
-    "name": "Beige Sandstone Pebbles",
-    "slug": "beige-sandstone-pebbles",
-    "categorySlug": "garden-stone",
-    "categoryName": "Garden Stone",
-    "description": "Elegant Beige Sandstone pebbles, smoothly tumbled for a refined finish. Their soothing neutral tones are perfect for creating zen gardens, contemporary pathways, and highlighting architectural planting beds.",
-    "shortDescription": "Smooth, neutral beige sandstone pebbles for elegant garden spaces.",
-    "images": [
-      "/images/products/beige pabbles.png",
-      "https://images.unsplash.com/photo-1416879595882-3373a0480b5b?w=800&q=80"
-    ],
-    "finishType": "Tumbled",
-    "finishTypes": [
-      "Tumbled"
-    ],
-    "size": "20-40mm",
-    "sizes": [
-      "20-40mm",
-      "40-60mm"
-    ],
-    "color": "Beige",
-    "thickness": "N/A",
-    "applications": [
-      "Zen Gardens",
-      "Pathways",
-      "Mulch Alternative",
-      "Interior Decor"
-    ],
-    "moq": "1000 kg",
-    "exportDetails": "Exported globally in bulk or retail-ready packaging.",
-    "isFeatured": false,
-    "tags": "beige sandstone pebbles neutral garden zen landscaping"
-  },
-  {
-    "id": 5,
-    "name": "Agra Red Mosaic Wall Cladding",
-    "slug": "agra-red-mosaic-wall-cladding",
-    "categorySlug": "wall-cladding",
-    "categoryName": "Wall Cladding",
-    "description": "Intricately crafted Agra Red Sandstone mosaic tiles for spectacular wall cladding. These interlocking panels offer a 3D textured surface that transforms any feature wall into a captivating focal point with rich crimson hues.",
-    "shortDescription": "Textured red sandstone mosaic panels for striking feature walls.",
-    "images": [
-      "https://images.unsplash.com/photo-1565182999561-18d7dc61c393?w=800&q=80"
-    ],
-    "finishType": "Split Face Mosaic",
-    "finishTypes": [
-      "Split Face",
-      "3D Interlocking"
-    ],
-    "size": "300x300mm (Sheet)",
-    "sizes": [
-      "150x600mm",
-      "300x300mm"
-    ],
-    "color": "Red/Terracotta",
-    "thickness": "15-25mm",
-    "applications": [
-      "Feature Walls",
-      "Exterior Facades",
-      "Fireplace Surrounds",
-      "Retail Interiors"
-    ],
-    "moq": "20 sq.m",
-    "exportDetails": "Securely packed in carton boxes and wooden pallets to prevent damage.",
-    "isFeatured": true,
-    "tags": "agra red mosaic wall cladding 3d feature wall"
-  },
-  {
-    "id": 6,
-    "name": "Beige Sandstone Mosaic Cladding",
-    "slug": "beige-sandstone-mosaic-cladding",
-    "categorySlug": "wall-cladding",
-    "categoryName": "Wall Cladding",
-    "description": "Beautiful Beige Sandstone mosaic wall cladding that brings subtle texture and brightness to your walls. The split-face finish emphasizes the natural grain and variations of the stone, perfect for modern and rustic designs alike.",
-    "shortDescription": "Elegant beige sandstone mosaic tiles for textured wall cladding.",
-    "images": [
-      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=800&q=80"
-    ],
-    "finishType": "Split Face Mosaic",
-    "finishTypes": [
-      "Split Face",
-      "Textured"
-    ],
-    "size": "300x300mm (Sheet)",
-    "sizes": [
-      "150x600mm",
-      "300x300mm"
-    ],
-    "color": "Beige/Cream",
-    "thickness": "15-25mm",
-    "applications": [
-      "Interior Feature Walls",
-      "Facades",
-      "Bathroom Accent Walls",
-      "Commercial Foyers"
-    ],
-    "moq": "20 sq.m",
-    "exportDetails": "Carton packed and palletized for secure international shipping.",
-    "isFeatured": true,
-    "tags": "beige sandstone mosaic wall cladding textured natural"
-  },
-  {
-    "id": 7,
-    "name": "Jodhpur Pink Sandstone Tiles",
-    "slug": "jodhpur-pink-sandstone-tiles",
-    "categorySlug": "sandstone-tiles",
-    "categoryName": "Sandstone Tiles",
-    "description": "Jodhpur Pink Sandstone is one of the most sought-after natural stones from Rajasthan, India. Known for its warm pinkish hue, this stone brings elegance and warmth to any space. Ideal for outdoor patios, swimming pool decks, driveways, and interior flooring.",
-    "shortDescription": "Classic pink sandstone tiles from Jodhpur, perfect for outdoor and indoor applications.",
-    "images": [
-      "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&q=80",
-      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=800&q=80",
-      "https://images.unsplash.com/photo-1565182999561-18d7dc61c393?w=800&q=80"
-    ],
-    "finishType": "Natural/Sandblasted",
-    "finishTypes": [
-      "Natural",
-      "Sandblasted",
-      "Honed",
-      "Bush Hammered"
-    ],
-    "size": "600x300mm",
-    "sizes": [
-      "300x300mm",
-      "600x300mm",
-      "600x600mm",
-      "900x600mm",
-      "Custom"
-    ],
-    "color": "Pink/Buff",
-    "thickness": "20-30mm",
-    "applications": [
-      "Flooring",
-      "Paving",
-      "Pool Decks",
-      "Garden Paths",
-      "Driveways"
-    ],
-    "moq": "50 sq.m",
-    "exportDetails": "Available in 20ft and 40ft containers. Packed in wooden crates.",
-    "isFeatured": true,
-    "tags": "pink sandstone tiles jodhpur rajasthan export"
-  },
-  {
-    "id": 8,
-    "name": "Teak Wood Sandstone Slabs",
-    "slug": "teak-wood-sandstone-slabs",
+    "name": "Dholpur Red Sandstone Slabs",
+    "slug": "dholpur-red-sandstone-slabs",
     "categorySlug": "sandstone-slabs",
     "categoryName": "Sandstone Slabs",
-    "description": "Teak Wood Sandstone features stunning wood-like grain patterns in warm brown and golden tones. Perfect for feature walls, countertops, and large format flooring. This premium stone is quarried from the heart of Rajasthan.",
-    "shortDescription": "Stunning wood-grain patterned sandstone slabs in warm brown tones.",
+    "description": "Large-format Dholpur Red Sandstone slabs, cut to precise dimensions for grand flooring, countertops, and statement feature walls. Prized for its strength and ability to withstand heavy rain, heat, and frost.",
+    "shortDescription": "Large-format red sandstone slabs from Dholpur for flooring and feature walls.",
     "images": [
-      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=800&q=80",
-      "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&q=80"
+      "/images/products/redstone-slab.jpg",
+      "/images/products/agra red natural.png"
     ],
-    "finishType": "Polished",
-    "finishTypes": [
-      "Polished",
-      "Honed",
-      "Natural"
-    ],
+    "finishType": "Natural/Honed",
+    "finishTypes": ["Natural", "Honed", "Polished"],
     "size": "1200x600mm",
-    "sizes": [
-      "600x600mm",
-      "1200x600mm",
-      "Custom Slabs"
-    ],
-    "color": "Brown/Golden",
-    "thickness": "18-25mm",
-    "applications": [
-      "Feature Walls",
-      "Countertops",
-      "Flooring",
-      "Cladding"
-    ],
+    "sizes": ["600x600mm", "1200x600mm", "Custom"],
+    "color": "Red",
+    "thickness": "20-40mm",
+    "applications": ["Flooring", "Feature Walls", "Countertops", "Cladding"],
     "moq": "30 sq.m",
     "exportDetails": "Exported worldwide. Custom thickness available.",
     "isFeatured": true,
-    "tags": "teak wood sandstone slabs brown feature wall"
+    "tags": "dholpur red sandstone slabs feature wall flooring"
   },
   {
-    "id": 9,
-    "name": "Autumn Brown Wall Cladding",
-    "slug": "autumn-brown-wall-cladding",
+    "id": 4,
+    "name": "Dholpur Beige Sandstone Slabs",
+    "slug": "dholpur-beige-sandstone-slabs",
+    "categorySlug": "sandstone-slabs",
+    "categoryName": "Sandstone Slabs",
+    "description": "Premium Dholpur Beige Sandstone slabs with a warm, neutral palette that blends seamlessly with modern and traditional architecture. Fine grain and consistent tone make it highly versatile for indoor and outdoor use.",
+    "shortDescription": "Versatile beige sandstone slabs from Dholpur for a clean, neutral aesthetic.",
+    "images": [
+      "/images/products/Dholpur Beige Sandstone Slabs.jpg",
+      "/images/products/beige Sand Stone tile.png"
+    ],
+    "finishType": "Polished/Natural",
+    "finishTypes": ["Polished", "Natural", "Brushed"],
+    "size": "1200x600mm",
+    "sizes": ["600x600mm", "1200x600mm", "Custom"],
+    "color": "Beige/Cream",
+    "thickness": "20-40mm",
+    "applications": ["Flooring", "Pool Surrounds", "Patios", "Countertops"],
+    "moq": "40 sq.m",
+    "exportDetails": "Available in full container loads with export-grade packaging.",
+    "isFeatured": true,
+    "tags": "dholpur beige sandstone slabs neutral elegant"
+  },
+  {
+    "id": 5,
+    "name": "Dholpur Red Sandstone Wall Cladding",
+    "slug": "dholpur-red-wall-cladding",
     "categorySlug": "wall-cladding",
     "categoryName": "Wall Cladding",
-    "description": "Autumn Brown Sandstone cladding brings a rich, earthy warmth to any wall. With its blend of brown, rust, and cream tones, it creates stunning feature walls for both residential and commercial projects.",
-    "shortDescription": "Rich brown-toned sandstone cladding for interior and exterior walls.",
+    "description": "Split-face Dholpur Red Sandstone cladding brings rich, natural texture to feature walls. Interlocking mosaic panels create a striking 3D surface for facades, fireplaces, and interiors.",
+    "shortDescription": "Textured red sandstone cladding panels for striking feature walls.",
     "images": [
-      "https://images.unsplash.com/photo-1565182999561-18d7dc61c393?w=800&q=80",
-      "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&q=80"
+      "/images/products/wall-stone-cladding.jpg",
+      "/images/products/agra red natural.png"
     ],
-    "finishType": "Split Face",
-    "finishTypes": [
-      "Split Face",
-      "Natural",
-      "Brushed"
-    ],
-    "size": "Variable mosaic",
-    "sizes": [
-      "Mosaic Sheets 30x30cm",
-      "Linear 10x40cm",
-      "Custom"
-    ],
-    "color": "Brown/Rust/Cream",
-    "thickness": "20-40mm",
-    "applications": [
-      "External Walls",
-      "Feature Walls",
-      "Fireplaces",
-      "Garden Walls"
-    ],
-    "moq": "50 sq.m",
-    "exportDetails": "Shipped globally in wooden crates.",
+    "finishType": "Split Face Mosaic",
+    "finishTypes": ["Split Face", "3D Interlocking"],
+    "size": "300x300mm (Sheet)",
+    "sizes": ["150x600mm", "300x300mm"],
+    "color": "Red",
+    "thickness": "15-25mm",
+    "applications": ["Feature Walls", "Exterior Facades", "Fireplace Surrounds"],
+    "moq": "20 sq.m",
+    "exportDetails": "Securely packed in carton boxes and wooden pallets to prevent damage.",
     "isFeatured": true,
-    "tags": "brown wall cladding sandstone exterior"
+    "tags": "dholpur red wall cladding mosaic feature wall"
   },
   {
-    "id": 10,
-    "name": "Buff Yellow Sandstone Cobbles",
-    "slug": "buff-yellow-cobbles",
+    "id": 6,
+    "name": "Dholpur Beige Sandstone Mosaic Cladding",
+    "slug": "dholpur-beige-mosaic-cladding",
+    "categorySlug": "wall-cladding",
+    "categoryName": "Wall Cladding",
+    "description": "Beige Dholpur Sandstone mosaic cladding highlights the stone's natural grain and subtle tonal variation. The split-face finish suits both modern and rustic wall designs.",
+    "shortDescription": "Elegant beige sandstone mosaic tiles for textured wall cladding.",
+    "images": [
+      "/images/products/beige Sand Stone tile.png",
+      "/images/products/Dholpur Beige Sandstone Slabs.jpg"
+    ],
+    "finishType": "Split Face Mosaic",
+    "finishTypes": ["Split Face", "Textured"],
+    "size": "300x300mm (Sheet)",
+    "sizes": ["150x600mm", "300x300mm"],
+    "color": "Beige/Cream",
+    "thickness": "15-25mm",
+    "applications": ["Interior Feature Walls", "Facades", "Bathroom Accent Walls"],
+    "moq": "20 sq.m",
+    "exportDetails": "Carton packed and palletized for secure international shipping.",
+    "isFeatured": true,
+    "tags": "dholpur beige mosaic wall cladding textured"
+  },
+  {
+    "id": 7,
+    "name": "Dholpur Red Sandstone Cobbles & Setts",
+    "slug": "dholpur-red-cobbles",
     "categorySlug": "cobbles",
     "categoryName": "Cobbles & Setts",
-    "description": "Traditional buff yellow sandstone cobbles hand-cut for an authentic heritage look. Perfect for driveways, courtyards, and period property restorations. Extremely durable and slip-resistant.",
-    "shortDescription": "Hand-cut buff yellow cobbles for driveways and heritage projects.",
+    "description": "Hand-cut Dholpur Red Sandstone cobbles and setts for an authentic, heritage-style look. Extremely durable and slip-resistant — ideal for driveways and courtyards.",
+    "shortDescription": "Hand-cut red sandstone cobbles for driveways and courtyards.",
     "images": [
-      "https://images.unsplash.com/photo-1597220004564-4feda7f8bdb9?w=800&q=80"
+      "/images/products/red-sandstone-cobbles.jpg"
     ],
     "finishType": "Natural/Riven",
-    "finishTypes": [
-      "Natural",
-      "Tumbled"
-    ],
+    "finishTypes": ["Natural", "Tumbled"],
     "size": "100x100mm",
-    "sizes": [
-      "100x100mm",
-      "150x150mm",
-      "Mixed Sizes"
-    ],
-    "color": "Buff/Yellow",
+    "sizes": ["100x100mm", "150x150mm", "Mixed Sizes"],
+    "color": "Red",
     "thickness": "50-80mm",
-    "applications": [
-      "Driveways",
-      "Courtyards",
-      "Pathways",
-      "Restoration"
-    ],
+    "applications": ["Driveways", "Courtyards", "Pathways", "Restoration"],
     "moq": "20 tonnes",
     "exportDetails": "Bulk export in jumbo bags or on pallets.",
     "isFeatured": false,
-    "tags": "cobbles setts sandstone driveway buff yellow"
+    "tags": "dholpur red cobbles setts driveway"
+  },
+  {
+    "id": 8,
+    "name": "Dholpur Beige Sandstone Cobbles & Setts",
+    "slug": "dholpur-beige-cobbles",
+    "categorySlug": "cobbles",
+    "categoryName": "Cobbles & Setts",
+    "description": "Traditional Dholpur Beige Sandstone cobbles, hand-cut for a warm, natural heritage look. Perfect for driveways, courtyards, and period-property restorations.",
+    "shortDescription": "Hand-cut beige cobbles for driveways and heritage projects.",
+    "images": [
+      "/images/products/beige pabbles.png"
+    ],
+    "finishType": "Natural/Riven",
+    "finishTypes": ["Natural", "Tumbled"],
+    "size": "100x100mm",
+    "sizes": ["100x100mm", "150x150mm", "Mixed Sizes"],
+    "color": "Beige/Buff",
+    "thickness": "50-80mm",
+    "applications": ["Driveways", "Courtyards", "Pathways", "Restoration"],
+    "moq": "20 tonnes",
+    "exportDetails": "Bulk export in jumbo bags or on pallets.",
+    "isFeatured": false,
+    "tags": "dholpur beige cobbles setts driveway"
+  },
+  {
+    "id": 9,
+    "name": "Dholpur Red Sandstone Pebbles",
+    "slug": "dholpur-red-sandstone-pebbles",
+    "categorySlug": "sandstone-pebbles",
+    "categoryName": "Sandstone Pebbles",
+    "description": "Smooth, naturally tumbled Dholpur Red Sandstone pebbles. These vibrant red pebbles add striking contrast to gardens, pathways, and water features.",
+    "shortDescription": "Vibrant red tumbled sandstone pebbles for decorative landscaping.",
+    "images": [
+      "/images/products/agra red pables.png",
+      "/images/products/red-sandstone-cobbles.jpg"
+    ],
+    "finishType": "Tumbled",
+    "finishTypes": ["Tumbled", "Natural"],
+    "size": "20-40mm",
+    "sizes": ["10-20mm", "20-40mm", "40-60mm"],
+    "color": "Red",
+    "thickness": "N/A",
+    "applications": ["Garden Borders", "Pathways", "Planters", "Water Features"],
+    "moq": "1000 kg",
+    "exportDetails": "Packed in 20kg poly bags or 1-ton jumbo bags.",
+    "isFeatured": true,
+    "tags": "dholpur red sandstone pebbles garden landscaping"
+  },
+  {
+    "id": 10,
+    "name": "Dholpur Beige Sandstone Pebbles",
+    "slug": "dholpur-beige-sandstone-pebbles",
+    "categorySlug": "sandstone-pebbles",
+    "categoryName": "Sandstone Pebbles",
+    "description": "Elegant Dholpur Beige Sandstone pebbles, smoothly tumbled for a refined finish. Their soothing neutral tones suit zen gardens and contemporary pathways.",
+    "shortDescription": "Smooth, neutral beige sandstone pebbles for elegant garden spaces.",
+    "images": [
+      "/images/products/beige pabbles.png",
+      "/images/products/villa-beige-flooring.jpg"
+    ],
+    "finishType": "Tumbled",
+    "finishTypes": ["Tumbled"],
+    "size": "20-40mm",
+    "sizes": ["20-40mm", "40-60mm"],
+    "color": "Beige",
+    "thickness": "N/A",
+    "applications": ["Zen Gardens", "Pathways", "Mulch Alternative", "Interior Decor"],
+    "moq": "1000 kg",
+    "exportDetails": "Exported globally in bulk or retail-ready packaging.",
+    "isFeatured": true,
+    "tags": "dholpur beige sandstone pebbles garden zen"
   },
   {
     "id": 11,
-    "name": "Mint Sandstone Stepping Stones",
-    "slug": "mint-sandstone-stepping-stones",
+    "name": "Dholpur Red Sandstone Stepping Stones",
+    "slug": "dholpur-red-stepping-stones",
     "categorySlug": "garden-stone",
     "categoryName": "Garden Stone",
-    "description": "Cool mint green sandstone stepping stones that add a fresh, natural look to any garden. Smooth honed surface provides safe walking while being slip-resistant when wet.",
-    "shortDescription": "Cool mint green stepping stones, perfect for garden paths.",
+    "description": "Natural Dholpur Red Sandstone stepping stones with a honed, slip-resistant surface — perfect for garden paths, patios, and pond surrounds.",
+    "shortDescription": "Red sandstone stepping stones for garden paths and patios.",
     "images": [
-      "https://images.unsplash.com/photo-1416879595882-3373a0480b5b?w=800&q=80"
+      "/images/products/red-sandstone-cobbles.jpg"
     ],
     "finishType": "Honed",
-    "finishTypes": [
-      "Honed",
-      "Natural"
-    ],
+    "finishTypes": ["Honed", "Natural"],
     "size": "600x600mm",
-    "sizes": [
-      "450x450mm",
-      "600x600mm",
-      "600x900mm",
-      "Irregular"
-    ],
-    "color": "Mint Green",
+    "sizes": ["450x450mm", "600x600mm", "Irregular"],
+    "color": "Red",
     "thickness": "25-40mm",
-    "applications": [
-      "Garden Paths",
-      "Patios",
-      "Landscaping",
-      "Pond Surrounds"
-    ],
+    "applications": ["Garden Paths", "Patios", "Landscaping", "Pond Surrounds"],
     "moq": "20 sq.m",
     "exportDetails": "Available year-round. Container and LCL shipments.",
-    "isFeatured": true,
-    "tags": "mint sandstone stepping stones garden path"
+    "isFeatured": false,
+    "tags": "dholpur red stepping stones garden path"
   },
   {
     "id": 12,
-    "name": "Grey Limestone Tiles",
-    "slug": "grey-limestone-tiles",
-    "categorySlug": "limestone",
-    "categoryName": "Limestone",
-    "description": "Sophisticated grey limestone tiles offering a contemporary, minimalist aesthetic. Perfect for modern homes and commercial spaces. The subtle veining and consistent colour create a clean, refined look.",
-    "shortDescription": "Contemporary grey limestone tiles for modern interiors and exteriors.",
+    "name": "Dholpur Beige Sandstone Garden Stone",
+    "slug": "dholpur-beige-garden-stone",
+    "categorySlug": "garden-stone",
+    "categoryName": "Garden Stone",
+    "description": "Beige Dholpur Sandstone landscape stone and edging, ideal for pathways, borders, and garden features that call for a soft, neutral tone.",
+    "shortDescription": "Beige landscape stone and edging for gardens and pathways.",
     "images": [
-      "https://images.unsplash.com/photo-1558618047-3c8c76ca7d13?w=800&q=80"
+      "/images/products/beige pabbles.png"
     ],
-    "finishType": "Honed",
-    "finishTypes": [
-      "Honed",
-      "Polished",
-      "Brushed",
-      "Sandblasted"
-    ],
+    "finishType": "Natural",
+    "finishTypes": ["Natural", "Honed"],
     "size": "600x600mm",
-    "sizes": [
-      "300x300mm",
-      "600x600mm",
-      "600x900mm",
-      "900x900mm"
-    ],
-    "color": "Grey/Silver",
-    "thickness": "20mm",
-    "applications": [
-      "Interior Flooring",
-      "Bathroom",
-      "Kitchen",
-      "Commercial Spaces"
-    ],
-    "moq": "50 sq.m",
-    "exportDetails": "Globally exported with quality certification.",
-    "isFeatured": true,
-    "tags": "grey limestone tiles modern interior"
+    "sizes": ["450x450mm", "600x600mm", "Irregular"],
+    "color": "Beige",
+    "thickness": "25-40mm",
+    "applications": ["Garden Borders", "Pathways", "Landscaping"],
+    "moq": "20 sq.m",
+    "exportDetails": "Available year-round. Container and LCL shipments.",
+    "isFeatured": false,
+    "tags": "dholpur beige garden stone landscaping"
   },
   {
     "id": 13,
-    "name": "Black Galaxy Granite",
-    "slug": "black-galaxy-granite",
-    "categorySlug": "granite",
-    "categoryName": "Granite",
-    "description": "Stunning Black Galaxy Granite from Andhra Pradesh features deep black background with gold and silver sparkle. This premium granite is perfect for kitchen countertops, bathroom vanities, and luxury flooring.",
-    "shortDescription": "Premium black granite with golden sparkle for luxury applications.",
+    "name": "Dholpur Sandstone Carved Planter & Fountain Bowls",
+    "slug": "dholpur-carved-planter-fountain-bowls",
+    "categorySlug": "garden-stone",
+    "categoryName": "Garden Stone",
+    "description": "Hand-carved tiered planter and fountain bowls, cut from solid Dholpur Sandstone by our in-house craftsmen. Each piece is individually shaped and finished, making it a striking centrepiece for courtyards, entrances, and water features.",
+    "shortDescription": "Hand-carved tiered sandstone planter and fountain bowls, individually crafted.",
     "images": [
-      "https://images.unsplash.com/photo-1607400201515-c2c41c07d307?w=800&q=80"
+      "/images/products/product-design1.jpg"
     ],
-    "finishType": "Polished",
-    "finishTypes": [
-      "Polished",
-      "Honed",
-      "Leathered"
-    ],
-    "size": "Slab/Custom",
-    "sizes": [
-      "Slabs 240x120cm",
-      "Tiles 60x60cm",
-      "Custom Cut"
-    ],
-    "color": "Black/Gold",
-    "thickness": "18-30mm",
-    "applications": [
-      "Kitchen Countertops",
-      "Vanity Tops",
-      "Flooring",
-      "Staircases"
-    ],
-    "moq": "5 slabs / 30 sq.m",
-    "exportDetails": "Premium packaging. Worldwide export available.",
+    "finishType": "Hand-Carved",
+    "finishTypes": ["Hand-Carved", "Polished"],
+    "size": "Custom",
+    "sizes": ["Small (30cm)", "Medium (45cm)", "Large (60cm)", "Custom"],
+    "color": "Red/Pink",
+    "thickness": "N/A",
+    "applications": ["Water Features", "Entrances", "Courtyards", "Garden Centrepieces"],
+    "moq": "1 piece (sample), 10 pieces (bulk export)",
+    "exportDetails": "Individually crated and cushioned to protect hand-carved detail in transit.",
     "isFeatured": true,
-    "tags": "black galaxy granite countertop kitchen luxury"
+    "tags": "dholpur sandstone carved planter fountain bowl decorative"
   },
   {
     "id": 14,
-    "name": "Makrana White Marble",
-    "slug": "makrana-white-marble",
-    "categorySlug": "marble",
-    "categoryName": "Marble",
-    "description": "The legendary Makrana White Marble from Rajasthan — the same stone used in the Taj Mahal. Pure white with subtle veining, this marble is the pinnacle of luxury. Perfect for high-end residential and hospitality projects.",
-    "shortDescription": "Legendary pure white marble from Makrana — the stone of the Taj Mahal.",
+    "name": "Dholpur Sandstone Carved Garden Bench",
+    "slug": "dholpur-carved-garden-bench",
+    "categorySlug": "garden-stone",
+    "categoryName": "Garden Stone",
+    "description": "A hand-carved Dholpur Sandstone garden bench with an ornate lattice backrest, made in the traditional Rajasthani stone-carving style. Solid, weatherproof, and built to last generations outdoors.",
+    "shortDescription": "Hand-carved sandstone garden bench with traditional Rajasthani lattice detailing.",
     "images": [
-      "https://images.unsplash.com/photo-1560472354-b33ff0c44a43?w=800&q=80"
+      "/images/products/product-garden-chair.jpg"
     ],
-    "finishType": "Polished",
-    "finishTypes": [
-      "Polished",
-      "Honed",
-      "Sandblasted"
-    ],
-    "size": "600x600mm",
-    "sizes": [
-      "600x600mm",
-      "900x600mm",
-      "Slabs",
-      "Custom"
-    ],
-    "color": "White",
-    "thickness": "18-25mm",
-    "applications": [
-      "Luxury Flooring",
-      "Feature Walls",
-      "Sculptures",
-      "Hospitality"
-    ],
-    "moq": "30 sq.m",
-    "exportDetails": "Certificate of authenticity provided. Global shipping.",
+    "finishType": "Hand-Carved/Polished",
+    "finishTypes": ["Hand-Carved", "Polished", "Natural"],
+    "size": "1500x600x900mm",
+    "sizes": ["1200mm", "1500mm", "Custom"],
+    "color": "Beige/Natural",
+    "thickness": "N/A",
+    "applications": ["Gardens", "Parks", "Patios", "Hotel Landscaping"],
+    "moq": "1 piece (sample), 10 pieces (bulk export)",
+    "exportDetails": "Crated fully assembled or disassembled on request for easier shipping.",
     "isFeatured": true,
-    "tags": "makrana white marble rajasthan taj mahal luxury"
-  },
-  {
-    "id": 15,
-    "name": "Desert Sand Sandstone Paving",
-    "slug": "desert-sand-paving",
-    "categorySlug": "sandstone-tiles",
-    "categoryName": "Sandstone Tiles",
-    "description": "Classic desert sand coloured sandstone paving that works beautifully with both traditional and contemporary landscapes. Weather-resistant and low maintenance.",
-    "shortDescription": "Versatile desert sand paving for gardens and patios worldwide.",
-    "images": [
-      "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&q=80"
-    ],
-    "finishType": "Natural/Riven",
-    "finishTypes": [
-      "Natural",
-      "Sandblasted",
-      "Honed"
-    ],
-    "size": "600x300mm",
-    "sizes": [
-      "300x300mm",
-      "600x300mm",
-      "600x600mm",
-      "900x600mm"
-    ],
-    "color": "Sand/Cream",
-    "thickness": "22mm",
-    "applications": [
-      "Patio",
-      "Driveway",
-      "Garden",
-      "Commercial Landscaping"
-    ],
-    "moq": "50 sq.m",
-    "exportDetails": "Ships worldwide. European CE marking available.",
-    "isFeatured": false,
-    "tags": "desert sand paving sandstone garden patio"
-  },
-  {
-    "id": 16,
-    "name": "Red Multicolour Sandstone",
-    "slug": "red-multicolour-sandstone",
-    "categorySlug": "sandstone-tiles",
-    "categoryName": "Sandstone Tiles",
-    "description": "Vibrant red multicolour sandstone with striking blend of red, pink, purple, and cream tones. Ideal for creating eye-catching feature areas and statement design elements.",
-    "shortDescription": "Bold red multi-toned sandstone for dramatic design statements.",
-    "images": [
-      "https://images.unsplash.com/photo-1565182999561-18d7dc61c393?w=800&q=80"
-    ],
-    "finishType": "Natural",
-    "finishTypes": [
-      "Natural",
-      "Honed",
-      "Bush Hammered"
-    ],
-    "size": "600x300mm",
-    "sizes": [
-      "300x300mm",
-      "600x300mm",
-      "600x600mm"
-    ],
-    "color": "Red/Multi",
-    "thickness": "20-25mm",
-    "applications": [
-      "Feature Areas",
-      "Swimming Pools",
-      "Landscaping",
-      "Commercial"
-    ],
-    "moq": "30 sq.m",
-    "exportDetails": "Available for international export with full documentation.",
-    "isFeatured": true,
-    "tags": "red multicolour sandstone vibrant paving"
-  },
-  {
-    "id": 17,
-    "name": "Kandla Grey Sandstone",
-    "slug": "kandla-grey-sandstone",
-    "categorySlug": "sandstone-tiles",
-    "categoryName": "Sandstone Tiles",
-    "description": "Popular Kandla Grey sandstone with cool grey tones and subtle brown and blue veining. One of the most exported Indian sandstones to UK and Europe for patio and garden use.",
-    "shortDescription": "UK's most popular imported Indian sandstone in cool grey tones.",
-    "images": [
-      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=800&q=80"
-    ],
-    "finishType": "Natural/Riven",
-    "finishTypes": [
-      "Natural",
-      "Sandblasted",
-      "Honed",
-      "Calibrated"
-    ],
-    "size": "600x300mm",
-    "sizes": [
-      "300x300mm",
-      "600x300mm",
-      "600x600mm",
-      "900x600mm",
-      "Random"
-    ],
-    "color": "Grey/Blue-Grey",
-    "thickness": "22-25mm",
-    "applications": [
-      "Patio",
-      "Garden",
-      "Pool Area",
-      "Commercial"
-    ],
-    "moq": "50 sq.m",
-    "exportDetails": "Most popular export to UK/EU. Available calibrated.",
-    "isFeatured": true,
-    "tags": "kandla grey sandstone paving uk export popular"
-  },
-  {
-    "id": 18,
-    "name": "Rainbow Sandstone Flagstone",
-    "slug": "rainbow-sandstone-flagstone",
-    "categorySlug": "sandstone-tiles",
-    "categoryName": "Sandstone Tiles",
-    "description": "Spectacular rainbow sandstone with a stunning palette of pink, purple, gold, and cream. Each piece is unique, making it perfect for bespoke luxury projects.",
-    "shortDescription": "Unique rainbow-coloured sandstone flagstones for luxury bespoke projects.",
-    "images": [
-      "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&q=80"
-    ],
-    "finishType": "Natural",
-    "finishTypes": [
-      "Natural",
-      "Honed"
-    ],
-    "size": "Random/Irregular",
-    "sizes": [
-      "Random",
-      "900x600mm",
-      "Custom"
-    ],
-    "color": "Multi/Rainbow",
-    "thickness": "25-40mm",
-    "applications": [
-      "Luxury Patios",
-      "Feature Gardens",
-      "Hotel Landscaping"
-    ],
-    "moq": "20 sq.m",
-    "exportDetails": "Unique stone — limited availability. Book in advance.",
-    "isFeatured": false,
-    "tags": "rainbow sandstone flagstone multi colour luxury"
+    "tags": "dholpur sandstone carved garden bench furniture rajasthani"
   }
 ]

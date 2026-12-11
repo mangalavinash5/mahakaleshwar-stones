@@ -22,7 +22,7 @@
 <!-- Search & Filter Bar -->
 <div class="filter-bar bg-white shadow-sm sticky-top-sub">
     <div class="container py-3">
-        <form method="get" asp-controller="Product" asp-action="Index" class="row g-3 align-items-end">
+        <form method="get" asp-controller="Product" asp-action="Index" class="row g-3 align-items-end" id="product-filter-form">
             <div class="col-lg-4 col-md-5">
                 <div class="search-input-wrap">
                     <i class="fas fa-search search-icon"></i>
@@ -44,7 +44,7 @@
                     <button type="submit" class="btn btn-gold w-100"><i class="fas fa-filter me-1"></i>Filter</button>
                 </div>
                 <div class="col-lg-3 col-md-12 text-end">
-                    <span class="text-muted">Showing <strong>@Model.Products.Count</strong> of
+                    <span class="text-muted" id="product-count">Showing <strong>@Model.Products.Count</strong> of
                         <strong>@Model.TotalCount</strong> products</span>
                     </div>
                 </form>
@@ -53,7 +53,7 @@
 
         <!-- Products Grid -->
         <section class="section-padding">
-            <div class="container">
+            <div class="container" id="product-results">
                 <!-- Active Filters -->
                 @if (!string.IsNullOrEmpty(Model.SelectedCategory) || !string.IsNullOrEmpty(Model.SearchTerm))
                 {
@@ -165,3 +165,85 @@
                         }
                     </div>
                 </section>
+
+@section Scripts {
+    <script>
+        // Filter products in place: fetch the filtered page and swap in only the
+        // results and the count, instead of reloading the whole site.
+        (function () {
+            var form = document.getElementById('product-filter-form');
+            var results = document.getElementById('product-results');
+            var count = document.getElementById('product-count');
+            if (!form || !results || !count || !window.fetch || !window.DOMParser) return;
+
+            var pending = null;
+
+            function urlFromForm() {
+                var params = new URLSearchParams();
+                new FormData(form).forEach(function (value, key) {
+                    if (value) params.append(key, value);
+                });
+                var qs = params.toString();
+                return form.getAttribute('action') + (qs ? '?' + qs : '');
+            }
+
+            function syncForm(url) {
+                var params = new URL(url, location.origin).searchParams;
+                form.elements['category'].value = params.get('category') || '';
+                form.elements['search'].value = params.get('search') || '';
+            }
+
+            function load(url, push) {
+                if (pending) pending.abort();
+                pending = new AbortController();
+                results.style.transition = 'opacity .15s';
+                results.style.opacity = '0.4';
+                fetch(url, { signal: pending.signal, headers: { 'X-Requested-With': 'fetch' } })
+                    .then(function (r) {
+                        if (!r.ok) throw new Error(r.status);
+                        return r.text();
+                    })
+                    .then(function (html) {
+                        var doc = new DOMParser().parseFromString(html, 'text/html');
+                        var newResults = doc.getElementById('product-results');
+                        var newCount = doc.getElementById('product-count');
+                        if (!newResults || !newCount) throw new Error('unexpected page');
+                        results.innerHTML = newResults.innerHTML;
+                        count.innerHTML = newCount.innerHTML;
+                        results.style.opacity = '';
+                        if (push) history.pushState({ productFilter: true }, '', url);
+                        syncForm(url);
+                        var top = form.closest('.filter-bar').getBoundingClientRect().top;
+                        if (top < 0) form.closest('.filter-bar').scrollIntoView({ behavior: 'smooth' });
+                    })
+                    .catch(function (err) {
+                        if (err.name === 'AbortError') return;
+                        location.href = url; // fall back to a normal page load
+                    });
+            }
+
+            form.elements['category'].addEventListener('change', function () {
+                load(urlFromForm(), true);
+            });
+
+            form.addEventListener('submit', function (e) {
+                e.preventDefault();
+                load(urlFromForm(), true);
+            });
+
+            // Pagination, filter-tag and "Clear All" links inside the results
+            results.addEventListener('click', function (e) {
+                var a = e.target.closest('a[href]');
+                if (!a || e.ctrlKey || e.metaKey || e.shiftKey || a.target === '_blank') return;
+                var url = new URL(a.href, location.origin);
+                if (url.origin !== location.origin || url.pathname.toLowerCase() !== form.getAttribute('action').toLowerCase()) return;
+                e.preventDefault();
+                load(url.pathname + url.search, true);
+            });
+
+            window.addEventListener('popstate', function () {
+                load(location.pathname + location.search, false);
+            });
+        })();
+    </script>
+}
